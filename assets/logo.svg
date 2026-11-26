@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MC Venture Group">
+  <defs>
+    <clipPath id="r"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="64" height="64" fill="#b4472a"/>
+    <circle cx="39" cy="25" r="10" fill="#f2a541"/>
+    <path d="M0 47 C14 35 26 35 36 42 C45 48 54 47 64 40 V64 H0 Z" fill="#fbf8f3"/>
+    <circle cx="17" cy="30" r="4.5" fill="#fbf8f3"/>
+  </g>
+</svg>
